@@ -1,0 +1,6 @@
+﻿.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+dataset/Online Retail.xlsx
+dataset/online_retail.zip
+outputs/cleaned_online_retail.csv
