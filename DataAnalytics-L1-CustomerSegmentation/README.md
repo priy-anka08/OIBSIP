@@ -59,8 +59,8 @@ To segment e-commerce customers into meaningful groups and develop targeted mark
 - Encourage referrals through customer rewards.
 
 ## Project Structure
-- `Customer_Segmentation_Analysis.ipynb` – Complete analysis notebook
-- `Online_Retail.xlsx` – Dataset copy used by the notebook
+- `notebooks/Customer_Segmentation_Analysis.ipynb` – Complete analysis notebook
+- `dataset/Online_Retail.xlsx` – Dataset copy used by the notebook
 - `outputs/Customer_Segmentation_Analysis.html` – Exported notebook report
 - `outputs/customer_segmentation_results.csv` – Customer-level segmentation results
 - `outputs/cluster_profiles.csv` – Cluster summary
@@ -70,10 +70,11 @@ To segment e-commerce customers into meaningful groups and develop targeted mark
 1. Install the required libraries:
    `pip install pandas numpy matplotlib seaborn scikit-learn openpyxl jupyter`
 2. Open Jupyter Notebook from the project directory.
-3. Run `Customer_Segmentation_Analysis.ipynb` cell by cell.
+3. Run `notebooks/Customer_Segmentation_Analysis.ipynb` cell by cell.
 
 ## Conclusion
 The analysis identified two distinct customer segments. The results demonstrate how RFM analysis and K-Means clustering can support data-driven marketing, customer retention, and customer value optimisation.
 
 ## Author
 Priyanka Gupta
+
